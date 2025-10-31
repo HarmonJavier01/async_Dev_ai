@@ -1,0 +1,10 @@
+﻿﻿node_modules/
+.env
+*.log
+
+# Google OAuth credentials
+google-oauth-client-id*
+google-oauth-secret*
+
+# Replicate API token
+replicate-api-token*
